@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Portfolio Satrio Aldiansyah</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b,#020617);
+color:white;
+overflow-x:hidden;
+}
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero{
+max-width:900px;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:15px;
+background:linear-gradient(90deg,#ffd700,#fff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero h2{
+font-weight:300;
+margin-bottom:20px;
+color:#d1d5db;
+}
+
+.hero p{
+font-size:1.1rem;
+line-height:1.8;
+color:#cbd5e1;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 30px;
+background:#ffd700;
+color:black;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-5px);
+}
+
+section{
+padding:80px 10%;
+}
+
+.title{
+font-size:2.5rem;
+text-align:center;
+margin-bottom:50px;
+color:#ffd700;
+}
+
+.card-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+padding:25px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,0.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#ffd700;
+}
+
+.card h3{
+color:#ffd700;
+margin-bottom:15px;
+}
+
+.card p{
+line-height:1.8;
+color:#e2e8f0;
+}
+
+.skill{
+margin-bottom:20px;
+}
+
+.skill-name{
+margin-bottom:8px;
+}
+
+.bar{
+height:10px;
+background:#334155;
+border-radius:20px;
+}
+
+.fill{
+height:100%;
+background:#ffd700;
+border-radius:20px;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:#020617;
+color:#94a3b8;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="hero">
+
+<h1>Satrio Aldiansyah</h1>
+
+<h2>Student • Technology Enthusiast • Future Developer</h2>
+
+<p>
+Saya adalah seorang siswa SMA yang memiliki minat besar
+dalam bidang teknologi, pemrograman, desain digital,
+serta pengembangan keterampilan abad ke-21.
+Saya senang mempelajari hal baru, bekerja sama dalam tim,
+dan terus mengembangkan kemampuan diri untuk menghadapi
+tantangan di masa depan.
+</p>
+
+<a href="#profil" class="btn">Lihat Profil</a>
+
+</div>
+
+</header>
+
+<section id="profil">
+
+<h2 class="title">Profil Pribadi</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>👤 Biodata</h3>
+<p>
+Nama : Satrio Aldiansyah<br>
+Tempat, Tanggal Lahir : Jakarta, 29 Mei 2009<br>
+Pendidikan : Sekolah Menengah Atas (SMA)
+</p>
+</div>
+
+<div class="card">
+<h3>📍 Alamat</h3>
+<p>
+Gg Service 1B<br>
+RT 01 / RW 10<br>
+Indonesia
+</p>
+</div>
+
+<div class="card">
+<h3>🎯 Tujuan</h3>
+<p>
+Menjadi individu yang mampu memanfaatkan teknologi
+untuk menciptakan solusi yang bermanfaat bagi masyarakat
+serta terus mengembangkan kemampuan akademik dan non-akademik.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Pengetahuan & Keahlian</h2>
+
+<div class="card">
+
+<div class="skill">
+<div class="skill-name">HTML & CSS</div>
+<div class="bar"><div class="fill" style="width:85%"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Dasar Pemrograman Python</div>
+<div class="bar"><div class="fill" style="width:80%"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Microsoft Word</div>
+<div class="bar"><div class="fill" style="width:90%"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Microsoft PowerPoint</div>
+<div class="bar"><div class="fill" style="width:88%"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Desain Presentasi</div>
+<div class="bar"><div class="fill" style="width:75%"></div></div>
+</div>
+
+<div class="skill">
+<div class="skill-name">Public Speaking</div>
+<div class="bar"><div class="fill" style="width:70%"></div></div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Pengalaman</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>💻 Pembuatan Website Sederhana</h3>
+<p>
+Mempelajari dan membuat website sederhana menggunakan
+HTML dan CSS sebagai bagian dari pengembangan keterampilan
+teknologi informasi.
+</p>
+</div>
+
+<div class="card">
+<h3>📚 Presentasi Kelompok</h3>
+<p>
+Aktif dalam berbagai kegiatan presentasi kelompok
+untuk melatih kemampuan komunikasi, kerja sama tim,
+dan penyampaian informasi secara efektif.
+</p>
+</div>
+
+<div class="card">
+<h3>📝 Penyusunan Laporan</h3>
+<p>
+Membuat berbagai laporan tugas sekolah menggunakan
+Microsoft Word dengan format yang rapi dan sistematis.
+</p>
+</div>
+
+<div class="card">
+<h3>🎨 Desain Materi Pembelajaran</h3>
+<p>
+Membantu membuat media presentasi dan materi visual
+untuk mendukung kegiatan belajar dan tugas sekolah.
+</p>
+</div>
+
+<div class="card">
+<h3>🔬 Praktikum Sekolah</h3>
+<p>
+Berpartisipasi dalam berbagai kegiatan praktikum
+dan observasi untuk meningkatkan pemahaman konsep
+ilmiah dan kemampuan analisis.
+</p>
+</div>
+
+<div class="card">
+<h3>🌐 Pembelajaran Mandiri</h3>
+<p>
+Secara aktif mempelajari teknologi dan pemrograman
+melalui internet, video pembelajaran, dan berbagai
+sumber edukasi digital.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="title">Tentang Saya</h2>
+
+<div class="card">
+<p>
+Saya percaya bahwa belajar adalah proses seumur hidup.
+Dengan semangat, rasa ingin tahu, dan kerja keras,
+saya terus berusaha meningkatkan kemampuan akademik,
+teknologi, komunikasi, dan kreativitas. Saya terbuka
+terhadap pengalaman baru serta siap menghadapi tantangan
+yang dapat membantu saya berkembang menjadi pribadi yang
+lebih baik di masa depan.
+</p>
+</div>
+
+</section>
+
+<footer>
+
+© 2026 | Portfolio Satrio Aldiansyah
+
+</footer>
+
+</body>
+</html>
